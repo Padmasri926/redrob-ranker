@@ -1,0 +1,79 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Candidate",
+  "type": "object",
+  "properties": {
+    "candidate_id": { "type": "string" },
+    "profile": {
+      "type": "object",
+      "properties": {
+        "headline": { "type": "string" },
+        "summary": { "type": "string" },
+        "location": { "type": "string" },
+        "years_of_experience": { "type": "number" }
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "years": { "type": "number" },
+          "endorsements": { "type": "integer" }
+        }
+      }
+    },
+    "career_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "company": { "type": "string" },
+          "start_date": { "type": "string" },
+          "end_date": { "type": ["string", "null"] },
+          "description": { "type": "string" },
+          "is_current": { "type": "boolean" }
+        }
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "degree": { "type": "string" },
+          "field": { "type": "string" },
+          "institution": { "type": "string" },
+          "year": { "type": "integer" }
+        }
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "issuer": { "type": "string" },
+          "year": { "type": "integer" }
+        }
+      }
+    },
+    "redrob_signals": {
+      "type": "object",
+      "properties": {
+        "open_to_work_flag": { "type": "boolean" },
+        "recruiter_response_rate": { "type": "number" },
+        "interview_completion_rate": { "type": "number" },
+        "github_activity_score": { "type": "number" },
+        "saved_by_recruiters_30d": { "type": "integer" },
+        "search_appearance_30d": { "type": "integer" },
+        "last_active_date": { "type": "string" },
+        "notice_period_days": { "type": "integer" }
+      }
+    }
+  },
+  "required": ["candidate_id"]
+}

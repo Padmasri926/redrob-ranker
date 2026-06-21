@@ -1,0 +1,54 @@
+# ── Competition data (never commit) ──────────────────────────────────────
+data/candidates.jsonl.gz
+data/candidates.jsonl
+data/*.gz
+data/*.jsonl
+
+# ── Pipeline output (generated files) ────────────────────────────────────
+output/
+*.csv
+
+# ── Keep these data files (schema + docs only) ───────────────────────────
+!data/candidate_schema.json
+!data/job_description.md
+!data/redrob_signals_doc.md
+!data/submission_spec.md
+
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ── IDE ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Debug / temp scripts ─────────────────────────────────────────────────
+inspect_rank81.py
